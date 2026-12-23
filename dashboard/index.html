@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контора: живой офис фабрики</title>
+<link rel="stylesheet" href="office.css">
+</head>
+<body>
+<canvas id="room" aria-hidden="true"></canvas>
+<div id="tags"></div>
+<header>
+  <h1>Контора</h1>
+  <p id="sum">Захожу в офис…</p>
+  <div class="ask">
+    <button data-ask="status">Как дела?</button>
+    <button data-ask="upcoming">Что выйдет?</button>
+    <button data-ask="needed">Что нужно от меня?</button>
+    <button id="pause">Пауза</button>
+  </div>
+</header>
+<aside id="panel" hidden></aside>
+<footer id="chans"></footer>
+<script src="office.js"></script>
+</body>
+</html>

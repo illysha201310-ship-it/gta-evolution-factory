@@ -1,0 +1,503 @@
+{
+  "_comment": "lang = на какой канал идут клипы (ru / en). Чат читаем у всех; видео пишем только у самых активных: captures_per_lang на каждый язык в эфире (энергосбережение). permission: unknown | allowed | denied.",
+  "channels": [
+    {
+      "login": "zloyn",
+      "name": "Злой",
+      "lang": "ru",
+      "audience": "ру, CS / IRL / игры",
+      "permission": "unknown"
+    },
+    {
+      "login": "evelone2004",
+      "name": "Эвелон",
+      "lang": "ru",
+      "audience": "ру, IRL / CS / шоу",
+      "permission": "unknown"
+    },
+    {
+      "login": "strogo",
+      "name": "Строго",
+      "lang": "ru",
+      "audience": "ру, CS / IRL",
+      "permission": "unknown"
+    },
+    {
+      "login": "recrent",
+      "name": "Рекрент",
+      "lang": "ru",
+      "audience": "ру, игры / IRL",
+      "permission": "unknown"
+    },
+    {
+      "login": "buster",
+      "name": "Бустер",
+      "lang": "ru",
+      "audience": "ру, IRL / шоу",
+      "permission": "unknown"
+    },
+    {
+      "login": "mokrivskyi",
+      "name": "Мокривский",
+      "lang": "ru",
+      "audience": "ру, IRL / шоу",
+      "permission": "unknown"
+    },
+    {
+      "login": "exile",
+      "name": "Экзайл",
+      "lang": "ru",
+      "audience": "ру, IRL / игры",
+      "permission": "unknown"
+    },
+    {
+      "login": "shadowkekw",
+      "name": "Шадоукек",
+      "lang": "ru",
+      "audience": "ру, игры / IRL",
+      "permission": "unknown"
+    },
+    {
+      "login": "mazellovvv",
+      "name": "Мазеллов",
+      "lang": "ru",
+      "audience": "ру, IRL / реакции",
+      "permission": "unknown"
+    },
+    {
+      "login": "kaicenat",
+      "name": "Kai Cenat",
+      "lang": "en",
+      "audience": "en, IRL / gaming",
+      "permission": "unknown"
+    },
+    {
+      "login": "xqc",
+      "name": "xQc",
+      "lang": "en",
+      "audience": "en, gaming / react",
+      "permission": "unknown"
+    },
+    {
+      "login": "jynxzi",
+      "name": "Jynxzi",
+      "lang": "en",
+      "audience": "en, gaming",
+      "permission": "unknown"
+    },
+    {
+      "login": "caseoh_",
+      "name": "CaseOh",
+      "lang": "en",
+      "audience": "en, gaming / funny",
+      "permission": "unknown"
+    },
+    {
+      "login": "zackrawrr",
+      "name": "Asmongold",
+      "lang": "en",
+      "audience": "en, react / gaming",
+      "permission": "unknown"
+    },
+    {
+      "login": "summit1g",
+      "name": "summit1g",
+      "lang": "en",
+      "audience": "en, GTA / gaming",
+      "permission": "unknown"
+    },
+    {
+      "login": "stableronaldo",
+      "name": "Ronaldo",
+      "lang": "en",
+      "audience": "en, gaming / IRL",
+      "permission": "unknown"
+    },
+    {
+      "login": "lacy",
+      "name": "Lacy",
+      "lang": "en",
+      "audience": "en, gaming / IRL",
+      "permission": "unknown"
+    },
+    {
+      "login": "rayasianboy",
+      "name": "RayAsianBoy",
+      "lang": "en",
+      "audience": "en, IRL / Kai Cenat crew",
+      "permission": "unknown"
+    },
+    {
+      "login": "rakai",
+      "name": "RaKai",
+      "lang": "en",
+      "audience": "en, IRL / Kai Cenat crew",
+      "permission": "unknown"
+    },
+    {
+      "login": "sypherpk",
+      "name": "SypherPK",
+      "lang": "en",
+      "audience": "en, gaming / GTA",
+      "permission": "unknown"
+    },
+    {
+      "login": "theburntpeanut",
+      "name": "TheBurntPeanut",
+      "lang": "en",
+      "audience": "en, gaming / funny",
+      "permission": "unknown"
+    },
+    {
+      "login": "tumblurr",
+      "name": "Tumblurr",
+      "lang": "en",
+      "audience": "en, gaming / GTA",
+      "permission": "unknown"
+    },
+    {
+      "login": "hasanabi",
+      "name": "HasanAbi",
+      "lang": "en",
+      "audience": "en, react / IRL",
+      "permission": "unknown"
+    },
+    {
+      "login": "clix",
+      "name": "Clix",
+      "lang": "en",
+      "audience": "en, GTA 6 marathon (campaign)",
+      "permission": "campaign"
+    },
+    {
+      "login": "yourragegaming",
+      "name": "YourRAGE",
+      "lang": "en",
+      "audience": "en, GTA 6 marathon (campaign)",
+      "permission": "campaign"
+    },
+    {
+      "login": "frametamer666",
+      "name": "Фрейм Тамер",
+      "lang": "ru",
+      "audience": "ru, популярный стример (GTA 6)",
+      "permission": "unknown"
+    },
+    {
+      "login": "bratishkinoff",
+      "name": "Братишкин",
+      "lang": "ru",
+      "audience": "ru, популярный стример (GTA 6)",
+      "permission": "unknown"
+    },
+    {
+      "login": "dmitry_lixxx",
+      "name": "Ликс",
+      "lang": "ru",
+      "audience": "ru, популярный стример (GTA 6)",
+      "permission": "unknown"
+    },
+    {
+      "login": "des0ut",
+      "name": "Десаут",
+      "lang": "ru",
+      "audience": "ru, популярный стример (GTA 6)",
+      "permission": "unknown"
+    },
+    {
+      "login": "stintik",
+      "name": "Стинт",
+      "lang": "ru",
+      "audience": "ru, популярный стример (GTA 6)",
+      "permission": "unknown"
+    },
+    {
+      "login": "hellyeahplay",
+      "name": "Хеллиеплей",
+      "lang": "ru",
+      "audience": "ru, популярный стример (GTA 6)",
+      "permission": "unknown"
+    },
+    {
+      "login": "zxcursed",
+      "name": "ZXCURSED",
+      "lang": "ru",
+      "audience": "ru, Dota 2",
+      "permission": "unknown",
+      "game": "Dota 2"
+    },
+    {
+      "login": "stray228",
+      "name": "Старый Бог",
+      "lang": "ru",
+      "audience": "ru, Dota 2",
+      "permission": "unknown",
+      "game": "Dota 2"
+    },
+    {
+      "login": "nix",
+      "name": "Nix",
+      "lang": "ru",
+      "audience": "ru, Dota 2",
+      "permission": "unknown",
+      "game": "Dota 2"
+    },
+    {
+      "login": "solo",
+      "name": "Solo",
+      "lang": "ru",
+      "audience": "ru, Dota 2",
+      "permission": "unknown",
+      "game": "Dota 2"
+    },
+    {
+      "login": "by_owl",
+      "name": "by_Owl",
+      "lang": "ru",
+      "audience": "ru, Dota 2",
+      "permission": "unknown",
+      "game": "Dota 2"
+    },
+    {
+      "login": "rostikfacekid",
+      "name": "Rostik",
+      "lang": "ru",
+      "audience": "ru, Dota 2",
+      "permission": "unknown",
+      "game": "Dota 2"
+    },
+    {
+      "login": "lenagol0vach",
+      "name": "Лена Головач",
+      "lang": "ru",
+      "audience": "ru, Dota 2",
+      "permission": "unknown",
+      "game": "Dota 2"
+    }
+  ],
+  "banner": {
+    "ru": {
+      "image": "clipper/banners/ru.png",
+      "text": "ПОДПИШИСЬ — ЛУЧШИЕ МОМЕНТЫ СТРИМОВ КАЖДЫЙ ДЕНЬ"
+    },
+    "en": {
+      "image": "clipper/banners/en.png",
+      "text": "FOLLOW FOR DAILY STREAM HIGHLIGHTS"
+    }
+  },
+  "ads": {
+    "en": {
+      "sponsor": "Aron Orlando — Miami House Party (Content Rewards music campaign)",
+      "music": "clipper/ads/aron_orlando_miami_house_party.mp3",
+      "music_volume": 0.22
+    },
+    "ru_off_20261130": {
+      "sponsor": "Playerok",
+      "sticker": "clipper/ads/playerok_sticker.mp4",
+      "sticker_sec": 12.25,
+      "midroll": "clipper/ads/playerok_midroll.mp4",
+      "midroll_sec": 3.2,
+      "midroll_volume": 0.9,
+      "sticker_twice": true,
+      "label": "Реклама · Playerok",
+      "erid": "",
+      "promo_text": ""
+    }
+  },
+  "captures_per_lang": {
+    "ru": 3,
+    "en": 5
+  },
+  "rebalance_sec": 300,
+  "quality": "1080p60,1080p,best",
+  "buffer_sec": 300,
+  "segment_sec": 4,
+  "pre_sec": 15,
+  "post_sec": 8,
+  "max_clip_sec": 40,
+  "threshold": 2.6,
+  "min_msgs_window": 10,
+  "cooldown_sec": 90,
+  "whisper_model": "small",
+  "auto_approve": true,
+  "qc": {
+    "min_words": 6,
+    "min_users": 12,
+    "require_cam_all": false,
+    "min_sec": 12,
+    "min_emotion": 3.0
+  },
+  "campaigns": [
+    {
+      "name": "Kai Cenat — $10K GTA 6 Pool (Clipped & Shipped)",
+      "streamers": [
+        "kaicenat"
+      ],
+      "tags": "#KaiCenat",
+      "payout": "пул $10 000 по просмотрам",
+      "url": "https://contentrewards.com/c/campaigns/1d2bcb00-c904-415f-aa82-f95b96baad86",
+      "require_cam": true,
+      "active": true,
+      "rules": [
+        "Kai Cenat — главный в кадре во всём клипе",
+        "имя Kai Cenat в подписи или тексте",
+        "#KaiCenat",
+        "без логотипов",
+        "не в негативном свете",
+        "пул делится после 750K просмотров на всех клипах"
+      ]
+    },
+    {
+      "name": "LACY — $12.5K GTA VI Marathon Pool (Reach)",
+      "streamers": [
+        "lacy"
+      ],
+      "tags": "#LACY",
+      "payout": "пул $12 500 по просмотрам",
+      "url": "https://contentrewards.com/c/campaigns/a5c63fad-cd53-4b81-9305-4a2d1696872a",
+      "require_cam": true,
+      "active": true,
+      "rules": [
+        "LACY — главный в кадре во всём клипе",
+        "имя LACY в подписи или тексте",
+        "#LACY",
+        "без логотипов",
+        "только английский текст",
+        "аудитория ≥50% англоязычная",
+        "пул делится после 750K просмотров"
+      ]
+    },
+    {
+      "name": "SypherPK — $7.5K Clipping (Reach)",
+      "streamers": [],
+      "tags": "#fortnitecreative #uefn",
+      "payout": "$2 за 1000 просмотров, выплата от 10K просмотров, до $500 за клип",
+      "url": "https://contentrewards.com/c/campaigns/f2c529a0-6777-4e8a-b50b-4c8bd4e4d90f",
+      "require_cam": true,
+      "active": true,
+      "type": "vod",
+      "vods": [
+        {
+          "url": "https://www.twitch.tv/videos/2929935152",
+          "start": "00:45:50",
+          "end": "03:30:00",
+          "who": "Sypher"
+        },
+        {
+          "url": "https://www.twitch.tv/videos/2929917089",
+          "start": "01:06:07",
+          "end": "03:03:10",
+          "who": "Replays"
+        },
+        {
+          "url": "https://www.twitch.tv/videos/2929952825",
+          "start": "00:25:00",
+          "end": "02:22:00",
+          "who": "Maddynf"
+        }
+      ],
+      "rules": [
+        "только записи 15 ноября (Sypher, Replays, Maddynf вместе)",
+        "#fortnitecreative #uefn",
+        "имя Sypher/Replays/Maddynf в подписи",
+        "только английский текст",
+        "без логотипов, не AI-видео"
+      ]
+    },
+    {
+      "name": "Dylan Page — $5K GTA VI Marathon (NewsDaddy)",
+      "streamers": [
+        "dylanpage"
+      ],
+      "tags": "#DylanPage",
+      "payout": "$1 за 1000 просмотров, $10–250 за клип",
+      "url": "https://contentrewards.com/c/campaigns/39753a1a-f1f3-491b-a8f6-0cfee0af0c97",
+      "require_cam": true,
+      "active": true,
+      "note": "эфир на YouTube — нужна ссылка из материалов кампании после вступления"
+    },
+    {
+      "name": "GTA 6 x Aron Orlando — Miami House Party (music)",
+      "streamers": [],
+      "tags": "#AronOrlando",
+      "payout": "$1 за 1000 просмотров, $5–100 за пост",
+      "type": "music",
+      "active": true,
+      "url": "https://contentrewards.com/c/campaigns/dc311e70-9c0e-42d6-a219-3d08a388c6e8",
+      "note": "трек кладётся в clipper/ads/aron_orlando_miami_house_party.mp3 — идёт в EN-клипы стримеров без своей кампании"
+    },
+    {
+      "name": "Clix — $5K GTA VI Marathon Pool (Reach)",
+      "streamers": [
+        "clix"
+      ],
+      "tags": "#Clix",
+      "payout": "пул $5 000 по просмотрам",
+      "url": "https://contentrewards.com/c/campaigns/985dc674-c75e-44fc-ac87-1b1506324389",
+      "require_cam": true,
+      "active": true,
+      "rules": [
+        "Clix — главный в кадре",
+        "имя в подписи",
+        "#Clix",
+        "без логотипов",
+        "только английский текст",
+        "ролик засчитывается от 500 просмотров",
+        "пул делится после 400K просмотров",
+        "сдать ссылку в первые 30 мин после публикации"
+      ]
+    },
+    {
+      "name": "YourRAGE — $5K GTA 6 Pool (Reach)",
+      "streamers": [
+        "yourragegaming"
+      ],
+      "tags": "#YourRAGE",
+      "payout": "пул $5 000 по просмотрам",
+      "url": "https://contentrewards.com/c/campaigns/be9b123e-ea47-4305-b6c5-af81f503b247",
+      "require_cam": true,
+      "active": true,
+      "rules": [
+        "YourRAGE — главный в кадре",
+        "имя в подписи",
+        "#YourRAGE",
+        "без логотипов",
+        "только английский текст",
+        "ролик засчитывается от 500 просмотров",
+        "пул делится после 500K просмотров",
+        "сдать ссылку в первые 30 мин после публикации"
+      ]
+    }
+  ],
+  "priority": [
+    "buster",
+    "kaicenat",
+    "lacy",
+    "caseoh_",
+    "xqc",
+    "zackrawrr",
+    "stableronaldo",
+    "theburntpeanut",
+    "evelone2004"
+  ],
+  "vod": {
+    "min_views": {
+      "ru": 3000,
+      "en": 3000
+    },
+    "per_channel": 2,
+    "min_sec": 8,
+    "every_sec": 1800,
+    "campaign_per_channel": 6
+  },
+  "curator": {
+    "tiktok_per_lang": 5,
+    "shorts_per_lang": 5,
+    "max_age_h": 36
+  },
+  "only_gta": true,
+  "originality": {
+    "enabled": false,
+    "slots": []
+  }
+}

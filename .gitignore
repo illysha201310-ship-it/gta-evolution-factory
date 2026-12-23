@@ -1,0 +1,27 @@
+# данные, ключи, токены — никогда в репозиторий
+data/
+.env
+*.env
+*token*
+*secret*
+*credential*
+*.db
+*.sqlite*
+# тяжёлое и рабочее
+media/
+exports/
+backups/
+output/
+workspace/
+ВЫЛОЖИТЬ*/
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.xlsx
+*.log
+logs/
+📊*
+▶*

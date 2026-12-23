@@ -1,0 +1,40 @@
+ПОДАЧА ПРИЛОЖЕНИЯ «Chat Went Crazy bot» НА ПРОВЕРКУ TIKTOK (чтобы бот публиковал сам)
+
+Где: developers.tiktok.com → Chat Went Crazy bot → вкладка «Production» (не Sandbox).
+
+━━ 1. App details → Basic information ━━
+App icon: рабочий стол → tiktok_icon_1024.png
+Category: Entertainment
+Description:
+Uploads our edited GTA 6 stream highlights to our own TikTok account as drafts to review and post.
+Terms of Service URL:  https://telegra.ph/Chat-Went-Crazy-bot--Terms-of-Service-11-19
+Privacy Policy URL:    https://telegra.ph/Chat-Went-Crazy-bot--Privacy-Policy-11-19
+Platforms: Desktop → Web/Desktop URL: https://www.tiktok.com/@chatwentcrazy999
+
+━━ 2. Products ━━
+Login Kit → Desktop → Redirect URI:  http://localhost:8778/callback/
+Content Posting API → включить «Direct Post»
+
+━━ 3. Scopes ━━
+user.info.basic, video.upload, video.publish
+
+━━ 4. App review → «Explain how each product and scope works» (вставить целиком) ━━
+Chat Went Crazy bot is a private desktop tool used only by the owner of @chatwentcrazy999.
+Login Kit (user.info.basic): the owner logs in with TikTok once; we show the connected account name and avatar.
+Content Posting API (video.upload): our editing software exports a finished vertical highlight video and uploads it
+to the owner's TikTok drafts (inbox) for final review.
+Content Posting API (video.publish): after the owner approves a video in our desktop dashboard, the app posts it to
+the owner's own account with the caption written by the owner, privacy level chosen by the owner, and comments/duet/
+stitch settings shown before posting, as required by the Content Sharing Guidelines.
+We never post to any account other than the authorized owner's, and never collect data from other users.
+
+━━ 5. Демо-ролик (TikTok требует видео, как работает приложение) ━━
+Запиши экран (Win + Alt + R — запись Xbox Game Bar), 1–2 минуты:
+  1) панель http://127.0.0.1:8777 → вкладка «Очередь на выкладку» (видно ролики с описаниями);
+  2) напиши мне «демо» — я запущу вход TikTok: покажи экран «Chat Went Crazy bot запрашивает доступ» → «Продолжить»;
+  3) я загружу ролик — покажи уведомление TikTok «Ваше видео из приложения Chat Went Crazy bot готово» и черновик.
+Файл видео загрузи в поле «Demo video».
+
+━━ 6. Submit for review ━━
+Справа вверху «Submit for review». Проверка обычно занимает от нескольких дней до 2 недель.
+После одобрения напиши мне — включу автопубликацию.
